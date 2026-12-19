@@ -201,6 +201,17 @@ h1 em, h2 em { font-style: normal; color: inherit; }
 .contact { padding-block: 140px; border-top: 1px solid var(--line); }
 .contact .eyebrow { color: var(--accent); }
 .contact h2 { margin: 0; font-size: clamp(54px, 6.6vw, 104px); line-height: .88; letter-spacing: -0.06em; font-weight: 700; }
+.hero-contact { position: absolute; z-index: 3; right: clamp(32px, 5vw, 80px); bottom: 20px; display: flex; gap: 12px; }
+.contact-btn {
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 8px 16px 8px 8px; border: 1px solid var(--light-line); border-radius: 6px;
+  background: rgba(0,0,0,.7); font-size: 15px; font-weight: 600; letter-spacing: -0.01em;
+  transition: border-color .2s, background .2s, transform .2s;
+}
+.contact-btn svg { width: 26px; height: 26px; flex: none; }
+.contact-btn:hover, .contact-btn:focus-visible { transform: translateY(-2px); outline: none; }
+.contact-btn.linkedin:hover, .contact-btn.linkedin:focus-visible { border-color: #0a66c2; background: rgba(10,102,194,.16); }
+.contact-btn.email:hover, .contact-btn.email:focus-visible { border-color: #e48bb0; background: rgba(228,139,176,.14); }
 .contact-link { display: flex; justify-content: space-between; padding: 22px 0; border-bottom: 1px solid var(--line); font-size: 18px; transition: padding .25s, color .25s; }
 .contact-link:first-of-type { margin-top: 60px; border-top: 1px solid var(--line); }
 .contact-link:hover { padding-left: 12px; color: var(--accent); }
@@ -220,6 +231,11 @@ footer p { justify-self: end; margin: 0; color: var(--ink-dim); }
   .intro-shade { background: linear-gradient(to bottom, rgba(0,0,0,.86) 0%, rgba(0,0,0,.72) 52%, rgba(0,0,0,.05) 70%, rgba(0,0,0,0) 100%), linear-gradient(to top, #000 0%, rgba(0,0,0,0) 12%); }
   .intro-copy { left: 16px; right: 16px; width: auto; top: 40px; }
   .intro-copy::before { margin-left: -16px; }
+  .hero-contact { right: 16px; bottom: 18px; gap: 8px; }
+  .intro-meta { right: 120px; line-height: 1.5; }
+  .contact-btn { padding: 7px; }
+  .contact-btn span { display: none; }
+  .contact-btn svg { width: 28px; height: 28px; }
   .intro h1 { font-size: clamp(40px, 11vw, 76px); white-space: normal; }
   .intro-deck { font-size: 17px; }
   .bullets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 460px; }
