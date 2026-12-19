@@ -247,17 +247,12 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
       noGlow();
     }
 
-    // car number + flag
+    // car number
     const numY = top + carH * 0.73;
     ctx.fillStyle = "rgba(255,240,248,.9)";
     ctx.font = `700 ${Math.round(carH * 0.1)}px ${FONT}`;
     ctx.textBaseline = "alphabetic";
     ctx.fillText(String(9462 + (((k % 40) + 40) % 40)), winX0, numY);
-    const fx = winX0 + carH * 0.34, fy = numY - carH * 0.075, fw = carH * 0.15, fh = carH * 0.08;
-    ctx.strokeStyle = "rgba(255,240,248,.7)"; ctx.lineWidth = 1;
-    ctx.strokeRect(fx, fy, fw, fh);
-    for (let r = 1; r < 5; r++) { ctx.beginPath(); ctx.moveTo(fx + fw * 0.4, fy + (fh * r) / 5); ctx.lineTo(fx + fw, fy + (fh * r) / 5); ctx.stroke(); }
-    ctx.fillStyle = "rgba(255,240,248,.35)"; ctx.fillRect(fx, fy, fw * 0.4, fh * 0.55);
 
     // destination sign
     const label = line.name.toUpperCase();
